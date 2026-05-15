@@ -11,7 +11,7 @@ public class Main {
         Bus bus3 = new Bus("B103", "Green Line", "Dhaka to Cox's Bazar", "10:00 PM", 1200);
 
         System.out.println("====================================");
-        System.out.println("     Bus Ticket Management System   ");
+        System.out.println("    Fuad Bus Ticket Management System   ");
         System.out.println("====================================");
 
         System.out.print("Enter passenger name: ");
